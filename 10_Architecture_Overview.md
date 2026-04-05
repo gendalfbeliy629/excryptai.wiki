@@ -1,0 +1,1 @@
+Общая архитектура: bot, api, web, external vendors, cache, deployment.
