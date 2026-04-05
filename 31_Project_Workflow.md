@@ -1,0 +1,1 @@
+Как команда ведёт Project, кто обновляет статусы, definition of done.
