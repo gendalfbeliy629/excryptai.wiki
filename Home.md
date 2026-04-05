@@ -3,7 +3,7 @@
 Добро пожаловать в базу знаний проекта crypto-AI.
 
 ## Быстрые ссылки
-- Product Overview
+- [Product Overview](https://github.com/gendalfbeliy629/excryptai/wiki/01_Product_Overview)
 - Roadmap
 - Architecture Overview
 - Components
