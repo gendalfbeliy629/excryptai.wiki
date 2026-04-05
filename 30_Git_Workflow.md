@@ -26,7 +26,7 @@ pnpm build:web
 ## push
 ```bash
 git add .
-git commit -m "Fix(235): Render port binding"
+git commit -m "Fix(#235): Render port binding"
 git push origin feature/web-starter
 ```
 
@@ -72,7 +72,7 @@ Naming задач (Issues)
 - Spike
 
 Примеры:
-- Feature(1): Добавить кеширование сигналов покупки
+- Feature(#1): Добавить кеширование сигналов покупки
 - [Bug] Исправить 404 при обновлении страницы dashboard
 - [Docs] Обновить описание API markets
 - [Spike] Исследовать staged scan для Pionex
