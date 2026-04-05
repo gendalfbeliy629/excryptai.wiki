@@ -3,24 +3,23 @@
 Добро пожаловать в базу знаний проекта crypto-AI.
 
 ## Быстрые ссылки
-- [Product Overview](./01_Product_Overview)
-- [Roadmap](../02_Roadmap)
-- [Architecture Overview](../10_Architecture_Overview)
-- [Components](../11_Components)
-- [Integrations](../12_Integrations)
-- [Data Flows](../13_Data_Flows)
-- [Business Rules](../20_Business_Rules)
-- [Use Cases](../21_Use_Cases)
-- [API Contracts](../22_API_Contracts)
-- [NFR](../23_NFR)
-- [Git Workflow](../30_Git_Workflow)
-- [Project Workflow](../31_Project_Workflow)
-- [Release Process](../32_Release_Process)
-- [Testing Strategy](../40_Testing_Strategy)
-- [Runbooks](../41_Runbooks)
-- [Environments](../42_Environments)
-- [Documentation Standards](../50_Documentation_Standards)
-- [ADR Index](../51_ADR_Index)
+- [Architecture Overview](./10_Architecture_Overview)
+- [Components](./11_Components)
+- [Integrations](./12_Integrations)
+- [Data Flows](./13_Data_Flows)
+- [Business Rules](./20_Business_Rules)
+- [Use Cases](./21_Use_Cases)
+- [API Contracts](./22_API_Contracts)
+- [NFR](./23_NFR)
+- [Git Workflow](./30_Git_Workflow)
+- [Project Workflow](./31_Project_Workflow)
+- [Release Process](./32_Release_Process)
+- [Testing Strategy](./40_Testing_Strategy)
+- [Runbooks](./41_Runbooks)
+- [Environments](./42_Environments)
+- [Documentation Standards](./50_Documentation_Standards)
+- [ADR Index](./51_ADR_Index)
+
 
 
 ## Назначение
