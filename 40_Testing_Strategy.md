@@ -1,1 +1,0 @@
-Unit / integration / smoke / manual testing.
